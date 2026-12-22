@@ -1,60 +1,19 @@
-# jorgebustos-ds
-Data Science &amp; Machine Learning Portfolio
-# Hi, I'm Jorge Bustos 👋
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Data+Science+Student;Machine+Learning+Enthusiast;Python+Developer;Future+AI+Engineer" />
+# Jorge Bustos | Data Science & Data Analytics
 
-### Data Science & Machine Learning Student
+Este repositorio funciona como índice de mi portafolio. Consulta mi [perfil profesional de GitHub](https://github.com/ioribofo12-prog) para conocer mi formación y habilidades.
 
-Passionate about Data Science, Machine Learning, Python and AI.
+## Proyectos publicados
 
----
+| Proyecto | Tecnologías | Resultados y enlace |
+| --- | --- | --- |
+| Interconnect — Customer Churn | Python, pandas, scikit-learn | [AUC-ROC 0.8415 · Recall 94.39%](https://github.com/ioribofo12-prog/interconnect-customer-churn) |
+| Vehicle Market — análisis de anuncios | Python, pandas, Plotly, Streamlit | [51,525 anuncios · 7 pruebas analíticas](https://github.com/ioribofo12-prog/tripleten/tree/main/proyecto7) |
 
-## 🚀 Technologies & Tools
+## Formación y contacto
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- Ingeniería Matemática (ESFM, IPN).
+- Bootcamp de Ciencia de Datos, TripleTen.
+- [LinkedIn](https://www.linkedin.com/in/jorge-bustos-gonzalez-323451405/)
+- [Portafolio web](https://ioribofo12-prog.github.io/)
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-- SQL
-- NumPy
-- Git
-- GitHub
-- Jupyter Notebook
-- HTML & CSS
----
-
-## 📊 Featured Projects
-
-### 🏠 House Price Prediction
-Machine learning model to classify house prices using Decision Trees.
-
-### 📈 Data Analysis Projects
-Exploratory data analysis using Pandas and visualization libraries.
-
-### 🤖 Machine Learning Projects
-Classification and prediction models developed with Scikit-learn.
-
----
-
-## 🌐 Portfolio
-
-[Visit My Portfolio](https://ioribofo12-prog.github.io/)
-
----
-
-## 📫 Contact
-
-- Email: iori.bofo12@gmail.com
-
----
-
-<p align="center">
-## ⚡ GitHub Stats
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ioribofo12-prog&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ioribofo12-prog&layout=compact&theme=tokyonight"/>
+**English:** Mathematical Engineering student and Data Science bootcamp graduate. Explore the linked projects for code, methodology, verified results and reproducibility instructions.
