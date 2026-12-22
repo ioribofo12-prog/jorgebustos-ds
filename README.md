@@ -8,6 +8,7 @@ Este repositorio funciona como índice de mi portafolio. Consulta mi [perfil pro
 | --- | --- | --- |
 | Interconnect — Customer Churn | Python, pandas, scikit-learn | [AUC-ROC 0.8415 · Recall 94.39%](https://github.com/ioribofo12-prog/interconnect-customer-churn) |
 | Vehicle Market — análisis de anuncios | Python, pandas, Plotly, Streamlit | [51,525 anuncios · 7 pruebas analíticas](https://github.com/ioribofo12-prog/tripleten/tree/main/proyecto7) |
+| Zuber — Chicago Taxi Analytics | PostgreSQL, SQLite, pandas, SciPy | [6 consultas originales · 13 pruebas sintéticas](https://github.com/ioribofo12-prog/zuber-chicago-taxi-sql) |
 
 ## Formación y contacto
 
