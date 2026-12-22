@@ -11,6 +11,7 @@ Este repositorio funciona como índice de mi portafolio. Consulta mi [perfil pro
 | Zuber — Chicago Taxi Analytics | PostgreSQL, SQLite, pandas, SciPy | [6 consultas originales · 13 pruebas sintéticas](https://github.com/ioribofo12-prog/zuber-chicago-taxi-sql) |
 | Sweet Lift Taxi — Pronóstico horario | Python, pandas, LightGBM, series temporales | [RMSE histórico 41.41 · 9 pruebas sintéticas](https://github.com/ioribofo12-prog/sweet-lift-taxi-demand-forecast) |
 | Computer Vision — ResNet50 | TensorFlow/Keras, regresión de imágenes | [7,591 imágenes analizadas · entrenamiento pendiente](https://github.com/ioribofo12-prog/computer-vision-age-estimation) |
+| Megaline — Análisis estadístico de tarifas | Python, pandas, SciPy, estadística inferencial | [500 clientes históricos · 15 pruebas sintéticas](https://github.com/ioribofo12-prog/megaline-telecom-statistical-analysis) |
 
 ## Formación y contacto
 
